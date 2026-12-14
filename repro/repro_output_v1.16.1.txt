@@ -1,0 +1,8 @@
+
+== flat prices, battery min_soc = 20 %, grid charging allowed
+  battery really at   10 % -> first steps [('21', 'hold', 20, 20), ('22', 'hold', 20, 20), ('23', 'hold', 20, 20), ('00', 'hold', 20, 20), ('01', 'hold', 20, 20), ('02', 'hold', 20, 20)]  cost 8.64
+  battery really at   20 % -> first steps [('21', 'hold', 20, 20), ('22', 'hold', 20, 20), ('23', 'hold', 20, 20), ('00', 'hold', 20, 20), ('01', 'hold', 20, 20), ('02', 'hold', 20, 20)]  cost 8.64
+
+== cheap night 00-05, battery min_soc = 20 %, grid charging allowed
+  battery really at   10 % -> first steps [('21', 'hold', 20, 20), ('22', 'hold', 20, 20), ('23', 'hold', 20, 20), ('00', 'charge_grid', 20, 36), ('01', 'charge_grid', 36, 52), ('02', 'charge_grid', 52, 68)]  cost 12.34
+  battery really at   20 % -> first steps [('21', 'hold', 20, 20), ('22', 'hold', 20, 20), ('23', 'hold', 20, 20), ('00', 'charge_grid', 20, 36), ('01', 'charge_grid', 36, 52), ('02', 'charge_grid', 52, 68)]  cost 12.34

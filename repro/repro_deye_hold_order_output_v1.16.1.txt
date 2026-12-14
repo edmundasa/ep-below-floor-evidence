@@ -1,0 +1,4 @@
+real battery level 10 %, min_soc 20 %, ctx soc after clamp = 20
+  hold   : program SOC [21], program charging ['Disabled']
+  normal : program SOC [20], program charging ['Disabled']
+  charge : program SOC [34], program charging ['Grid']

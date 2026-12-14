@@ -1,0 +1,8 @@
+Energy Pilot container log, 2026-12-12. Times converted to UTC (the container logs local time, UTC+2).
+Everything between the two lines below that is not routine ("Prices changed - making a new plan" every 15 min, the
+"Home Assistant's folder isn't mapped" notice every 30 min) was removed; there was nothing else: no warning, no error.
+
+2026-12-12 10:20:28Z INFO energy_pilot.ha: Connected to Home Assistant 2026.11.1 (486 entities)        <- container (re)started after the update to v1.10.6
+2026-12-12 10:44:21Z INFO energy_pilot.control: battery: the owner's own settings written down (18)     <- control starts; the 6 programs are rewritten from here
+
+(after that: no control, selftest or warning line until 20:05Z, when Home Assistant itself was down for a few minutes after the power cut)

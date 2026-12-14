@@ -1,0 +1,14 @@
+{
+  "note": "Only the settings that matter here. No identifiers, entity names, tokens or addresses.",
+  "version": "v1.10.6 (Docker image ghcr.io/clahen86/energy-pilot:latest, pulled 2026-12-12)",
+  "profile": "solarman (Deye)",
+  "control.battery": "control (from 10:44Z on 2026-12-12; the log line above)",
+  "battery_min_soc": 20,
+  "battery_kwh": null,
+  "learned_capacity_kwh (engine.capacity)": 18.3,
+  "battery_charge_kw": 12,
+  "battery_discharge_kw": 3,
+  "battery_grid_max": 100,
+  "battery_care": "balanced",
+  "auto_test": true
+}
